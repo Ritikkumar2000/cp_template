@@ -1,7 +1,7 @@
 {
 	"Print to console": 
 	{
-		"prefix": "#inc(new snip)",
+		"prefix": "cp",
 		"body": 
 		[
 			"#include <bits/stdc++.h>",
